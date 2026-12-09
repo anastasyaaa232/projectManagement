@@ -1,0 +1,19 @@
+Временные файлы Python
+
+pycache/
+*.pyc
+
+Временные файлы редакторов
+
+.vscode/
+.idea/
+
+Резервные копии
+
+*.bak
+*.tmp
+
+Системные файлы Windows
+
+Thumbs.db
+Desktop.ini
